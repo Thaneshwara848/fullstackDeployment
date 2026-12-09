@@ -21,3 +21,5 @@ export const updateEmployee = (id, e) =>
   request(`/employees/${id}`, { method: "PUT", body: JSON.stringify(e) });
 export const deleteEmployee = (id) =>
   request(`/employees/${id}`, { method: "DELETE" });
+export const deleteAllEmployees = () =>
+  request("/employees", { method: "DELETE" });
